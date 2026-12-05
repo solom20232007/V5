@@ -1,0 +1,36 @@
+{
+  "updated_at_utc": "2026-12-05 16:55",
+  "decided_signals_total": 10,
+  "window": 10,
+  "overall": {
+    "n": 10,
+    "win_rate": 0.4,
+    "sl_rate": 0.6,
+    "timeout_rate": 0.0,
+    "avg_exit_pct": -1.1,
+    "expectancy_R": -0.2
+  },
+  "by_lane": {
+    "PERSISTENT": {
+      "n": 3,
+      "win_rate": 0.667,
+      "sl_rate": 0.333,
+      "timeout_rate": 0.0,
+      "avg_exit_pct": 0.33,
+      "expectancy_R": 0.333,
+      "decision": "عينة صغيرة (<15)"
+    },
+    "STRICT": {
+      "n": 7,
+      "win_rate": 0.286,
+      "sl_rate": 0.714,
+      "timeout_rate": 0.0,
+      "avg_exit_pct": -1.71,
+      "expectancy_R": -0.429,
+      "decision": "عينة صغيرة (<15)"
+    }
+  },
+  "adjustments": {},
+  "dry_run": false,
+  "note": "expectancy_R = متوسط (النتيجة % / نسبة SL). موجب = رابح. التعادل عند فوز ~40% لو TP1=1.5R."
+}
