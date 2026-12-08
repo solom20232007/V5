@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-08T04:30:42.984038+00:00",
+ "updated": "2026-12-08T05:00:48.370127+00:00",
  "lanes": {
   "ALL": {
-   "alpha": 13.0,
+   "alpha": 14.0,
    "beta": 19.0,
-   "mean": 0.4062,
-   "lower_80": 0.2967,
+   "mean": 0.4242,
+   "lower_80": 0.3156,
    "bt_wins": 8,
    "bt_losses": 12,
-   "live_wins": 4,
+   "live_wins": 5,
    "live_losses": 6
   },
   "EXPLOSIVE": {
@@ -22,13 +22,13 @@
    "live_losses": 0
   },
   "PERSISTENT": {
-   "alpha": 7.0,
+   "alpha": 8.0,
    "beta": 9.0,
-   "mean": 0.4375,
-   "lower_80": 0.2833,
+   "mean": 0.4706,
+   "lower_80": 0.3198,
    "bt_wins": 4,
    "bt_losses": 7,
-   "live_wins": 2,
+   "live_wins": 3,
    "live_losses": 1
   },
   "STRICT": {
@@ -45,12 +45,12 @@
  "lr": {
   "fng": {
    "0": {
-    "lr": 1.199,
-    "n": 20,
-    "wins": 10
+    "lr": 1.2207,
+    "n": 21,
+    "wins": 11
    },
    "1": {
-    "lr": 0.7018,
+    "lr": 0.6887,
     "n": 9,
     "wins": 1
    }
