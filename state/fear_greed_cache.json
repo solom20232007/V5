@@ -1,9 +1,9 @@
 {
  "current": {
-  "value": 10,
+  "value": 12,
   "label": "EXTREME_FEAR",
-  "ts": 1797552000,
-  "fetched": 1797638155.0977387
+  "ts": 1797638400,
+  "fetched": 1797642047.4994934
  },
  "history": {
   "2026-12-13": 7,
