@@ -6,20 +6,20 @@
     "max_positions": 5,
     "compounding": true
   },
-  "signals": 14,
-  "taken": 14,
+  "signals": 15,
+  "taken": 15,
   "skipped_max_positions": 0,
-  "final_equity": 972.46,
-  "return_pct": -2.75,
+  "final_equity": 963.22,
+  "return_pct": -3.68,
   "max_drawdown_pct": 5.6,
-  "win_rate": 0.4286,
-  "profit_factor": 0.632,
-  "avg_pnl": -1.967,
+  "win_rate": 0.4,
+  "profit_factor": 0.562,
+  "avg_pnl": -2.452,
   "best_trade": 22.88,
   "worst_trade": -10.68,
   "monthly_pnl": {
     "2026-10": 8.0,
     "2026-11": -56.47,
-    "2026-12": 20.93
+    "2026-12": 11.69
   }
 }
