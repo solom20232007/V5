@@ -1,42 +1,32 @@
 {
- "updated": "2026-12-20T08:00:58.640907+00:00",
+ "updated": "2026-12-20T08:13:51.179369+00:00",
  "lanes": {
   "ALL": {
-   "alpha": 12.0,
-   "beta": 18.0,
-   "mean": 0.4,
-   "lower_80": 0.2872,
-   "bt_wins": 5,
-   "bt_losses": 9,
+   "alpha": 10.0,
+   "beta": 16.0,
+   "mean": 0.3846,
+   "lower_80": 0.2646,
+   "bt_wins": 3,
+   "bt_losses": 7,
    "live_wins": 6,
    "live_losses": 8
   },
-  "EXPLOSIVE": {
-   "alpha": 1.0,
-   "beta": 2.0,
-   "mean": 0.3333,
-   "lower_80": 0.0313,
-   "bt_wins": 0,
-   "bt_losses": 1,
-   "live_wins": 0,
-   "live_losses": 0
-  },
   "PERSISTENT": {
    "alpha": 6.0,
-   "beta": 9.0,
-   "mean": 0.4,
-   "lower_80": 0.243,
+   "beta": 8.0,
+   "mean": 0.4286,
+   "lower_80": 0.2648,
    "bt_wins": 2,
-   "bt_losses": 5,
+   "bt_losses": 4,
    "live_wins": 3,
    "live_losses": 3
   },
   "STRICT": {
-   "alpha": 7.0,
+   "alpha": 5.0,
    "beta": 9.0,
-   "mean": 0.4375,
-   "lower_80": 0.2833,
-   "bt_wins": 3,
+   "mean": 0.3571,
+   "lower_80": 0.1986,
+   "bt_wins": 1,
    "bt_losses": 3,
    "live_wins": 3,
    "live_losses": 5
@@ -45,12 +35,12 @@
  "lr": {
   "fng": {
    "0": {
-    "lr": 1.0405,
-    "n": 24,
-    "wins": 10
+    "lr": 1.032,
+    "n": 20,
+    "wins": 8
    },
    "1": {
-    "lr": 0.8773,
+    "lr": 0.8828,
     "n": 3,
     "wins": 0
    }

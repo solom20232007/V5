@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-13T16:01:45.973867+00:00",
+  "run_at": "2026-12-20T08:14:23.467825+00:00",
   "trials": 311,
   "train_frac": 0.7,
-  "train_records": 12066,
-  "test_records": 4650,
+  "train_records": 12875,
+  "test_records": 5213,
   "best_params": {
     "FINAL_SCORE": 80,
     "PERSISTENT_FINAL_SCORE": 70,
@@ -15,78 +15,31 @@
   "best_fng_mode": "adjust",
   "best_train": {
     "trades": 10,
-    "win_rate": 0.5,
-    "expectancy_r": 0.0684,
-    "avg_net_pct": 0.3202,
-    "profit_factor": 1.168,
-    "total_r": 0.684,
-    "max_dd_r": 2.171,
-    "max_losing_streak": 3,
-    "avg_bars_held": 42.3,
+    "win_rate": 0.3,
+    "expectancy_r": -0.335,
+    "avg_net_pct": -1.0606,
+    "profit_factor": 0.561,
+    "total_r": -3.35,
+    "max_dd_r": 6.549,
+    "max_losing_streak": 6,
+    "avg_bars_held": 43.4,
     "by_lane": {
-      "EXPLOSIVE": {
-        "trades": 1,
-        "win_rate": 0.0,
-        "expectancy_r": -0.62
-      },
       "PERSISTENT": {
         "trades": 6,
         "win_rate": 0.333,
-        "expectancy_r": 0.096
+        "expectancy_r": -0.059
       },
       "STRICT": {
-        "trades": 3,
-        "win_rate": 1.0,
-        "expectancy_r": 0.242
+        "trades": 4,
+        "win_rate": 0.25,
+        "expectancy_r": -0.75
       }
     },
     "by_horizon": {
       "INTRADAY": {
-        "trades": 8,
-        "win_rate": 0.625,
-        "avg_net_pct": 0.653
-      },
-      "SCALPING": {
-        "trades": 2,
-        "win_rate": 0.0,
-        "avg_net_pct": -1.011
-      }
-    },
-    "by_outcome": {
-      "TIMEOUT": 5,
-      "SL": 3,
-      "BE": 1,
-      "TP3": 1
-    }
-  },
-  "best_train_objective": -1000000000.0,
-  "best_test": {
-    "trades": 4,
-    "win_rate": 0.0,
-    "expectancy_r": -1.0943,
-    "avg_net_pct": -3.55,
-    "profit_factor": 0.0,
-    "total_r": -4.377,
-    "max_dd_r": 4.377,
-    "max_losing_streak": 4,
-    "avg_bars_held": 41.0,
-    "by_lane": {
-      "PERSISTENT": {
-        "trades": 1,
-        "win_rate": 0.0,
-        "expectancy_r": -1.12
-      },
-      "STRICT": {
-        "trades": 3,
-        "win_rate": 0.0,
-        "expectancy_r": -1.086
-      }
-    },
-    "by_horizon": {
-      "INTRADAY": {
-        "trades": 3,
-        "win_rate": 0.0,
-        "avg_net_pct": -3.8
+        "trades": 9,
+        "win_rate": 0.333,
+        "avg_net_pct": -0.867
       },
       "SCALPING": {
         "trades": 1,
@@ -95,8 +48,21 @@
       }
     },
     "by_outcome": {
-      "SL": 4
+      "SL": 7,
+      "TIMEOUT": 2,
+      "TP3": 1
     }
+  },
+  "best_train_objective": -1000000000.0,
+  "best_test": {
+    "trades": 0,
+    "win_rate": 0.0,
+    "expectancy_r": 0.0,
+    "avg_net_pct": 0.0,
+    "profit_factor": 0.0,
+    "total_r": 0.0,
+    "max_dd_r": 0.0,
+    "max_losing_streak": 0
   },
   "best_test_objective": -1000000000.0,
   "current_params": {
@@ -109,77 +75,31 @@
   },
   "current_train": {
     "trades": 10,
-    "win_rate": 0.5,
-    "expectancy_r": 0.0684,
-    "avg_net_pct": 0.3202,
-    "profit_factor": 1.168,
-    "total_r": 0.684,
-    "max_dd_r": 2.171,
-    "max_losing_streak": 3,
-    "avg_bars_held": 42.3,
+    "win_rate": 0.3,
+    "expectancy_r": -0.335,
+    "avg_net_pct": -1.0606,
+    "profit_factor": 0.561,
+    "total_r": -3.35,
+    "max_dd_r": 6.549,
+    "max_losing_streak": 6,
+    "avg_bars_held": 43.4,
     "by_lane": {
-      "EXPLOSIVE": {
-        "trades": 1,
-        "win_rate": 0.0,
-        "expectancy_r": -0.62
-      },
       "PERSISTENT": {
         "trades": 6,
         "win_rate": 0.333,
-        "expectancy_r": 0.096
+        "expectancy_r": -0.059
       },
       "STRICT": {
-        "trades": 3,
-        "win_rate": 1.0,
-        "expectancy_r": 0.242
+        "trades": 4,
+        "win_rate": 0.25,
+        "expectancy_r": -0.75
       }
     },
     "by_horizon": {
       "INTRADAY": {
-        "trades": 8,
-        "win_rate": 0.625,
-        "avg_net_pct": 0.653
-      },
-      "SCALPING": {
-        "trades": 2,
-        "win_rate": 0.0,
-        "avg_net_pct": -1.011
-      }
-    },
-    "by_outcome": {
-      "TIMEOUT": 5,
-      "SL": 3,
-      "BE": 1,
-      "TP3": 1
-    }
-  },
-  "current_test": {
-    "trades": 4,
-    "win_rate": 0.0,
-    "expectancy_r": -1.0943,
-    "avg_net_pct": -3.55,
-    "profit_factor": 0.0,
-    "total_r": -4.377,
-    "max_dd_r": 4.377,
-    "max_losing_streak": 4,
-    "avg_bars_held": 41.0,
-    "by_lane": {
-      "PERSISTENT": {
-        "trades": 1,
-        "win_rate": 0.0,
-        "expectancy_r": -1.12
-      },
-      "STRICT": {
-        "trades": 3,
-        "win_rate": 0.0,
-        "expectancy_r": -1.086
-      }
-    },
-    "by_horizon": {
-      "INTRADAY": {
-        "trades": 3,
-        "win_rate": 0.0,
-        "avg_net_pct": -3.8
+        "trades": 9,
+        "win_rate": 0.333,
+        "avg_net_pct": -0.867
       },
       "SCALPING": {
         "trades": 1,
@@ -188,8 +108,20 @@
       }
     },
     "by_outcome": {
-      "SL": 4
+      "SL": 7,
+      "TIMEOUT": 2,
+      "TP3": 1
     }
+  },
+  "current_test": {
+    "trades": 0,
+    "win_rate": 0.0,
+    "expectancy_r": 0.0,
+    "avg_net_pct": 0.0,
+    "profit_factor": 0.0,
+    "total_r": 0.0,
+    "max_dd_r": 0.0,
+    "max_losing_streak": 0
   },
   "current_test_objective": -1000000000.0,
   "accepted": false,
@@ -208,7 +140,7 @@
       },
       "fng_mode": "adjust",
       "trades": 10,
-      "expectancy_r": 0.0684
+      "expectancy_r": -0.335
     },
     {
       "objective": -1000000000.0,
@@ -235,8 +167,8 @@
         "RISK_RR_TP1": 1.758
       },
       "fng_mode": "adjust",
-      "trades": 7,
-      "expectancy_r": -0.1205
+      "trades": 8,
+      "expectancy_r": -0.4661
     },
     {
       "objective": -1000000000.0,
@@ -249,8 +181,8 @@
         "RISK_RR_TP1": 2.304
       },
       "fng_mode": "adjust",
-      "trades": 3,
-      "expectancy_r": 0.3016
+      "trades": 4,
+      "expectancy_r": -0.495
     },
     {
       "objective": -1000000000.0,
@@ -263,8 +195,8 @@
         "RISK_RR_TP1": 1.153
       },
       "fng_mode": "off",
-      "trades": 10,
-      "expectancy_r": -0.1348
+      "trades": 9,
+      "expectancy_r": -0.3972
     },
     {
       "objective": -1000000000.0,
@@ -291,8 +223,8 @@
         "RISK_RR_TP1": 2.328
       },
       "fng_mode": "off",
-      "trades": 9,
-      "expectancy_r": 0.2966
+      "trades": 8,
+      "expectancy_r": -0.0307
     },
     {
       "objective": -1000000000.0,
@@ -306,7 +238,7 @@
       },
       "fng_mode": "adjust",
       "trades": 13,
-      "expectancy_r": -0.192
+      "expectancy_r": -0.5023
     },
     {
       "objective": -1000000000.0,
@@ -320,7 +252,7 @@
       },
       "fng_mode": "adjust",
       "trades": 4,
-      "expectancy_r": 0.179
+      "expectancy_r": -0.495
     },
     {
       "objective": -1000000000.0,
@@ -334,7 +266,7 @@
       },
       "fng_mode": "off",
       "trades": 12,
-      "expectancy_r": -0.1024
+      "expectancy_r": -0.3813
     }
   ]
 }

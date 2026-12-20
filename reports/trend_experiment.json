@@ -1,173 +1,173 @@
 {
   "test_from": "2026-03-21T19:12:00+00:00",
-  "symbols": 27,
+  "symbols": 26,
   "results": {
     "20/10 + BTC filter": {
       "train": {
-        "trades": 116,
-        "win_rate": 0.2672,
-        "avg_net_pct": 5.217,
-        "median_net_pct": -9.27,
-        "profit_factor": 1.71,
-        "total_pct": 605.19,
-        "avg_days": 17.2,
+        "trades": 110,
+        "win_rate": 0.2818,
+        "avg_net_pct": 5.355,
+        "median_net_pct": -9.118,
+        "profit_factor": 1.75,
+        "total_pct": 589.05,
+        "avg_days": 18.4,
         "best": 928.98,
         "worst": -22.69,
         "by_reason": {
-          "TRAIL": 60,
-          "STOP": 56
+          "TRAIL": 58,
+          "STOP": 52
         }
       },
       "test": {
-        "trades": 89,
-        "win_rate": 0.2921,
-        "avg_net_pct": 5.47,
-        "median_net_pct": -6.584,
-        "profit_factor": 1.852,
-        "total_pct": 486.85,
-        "avg_days": 18.2,
+        "trades": 87,
+        "win_rate": 0.2874,
+        "avg_net_pct": 5.062,
+        "median_net_pct": -7.339,
+        "profit_factor": 1.759,
+        "total_pct": 440.37,
+        "avg_days": 17.3,
         "best": 184.14,
         "worst": -20.96,
         "by_reason": {
-          "TRAIL": 45,
-          "STOP": 44
+          "TRAIL": 44,
+          "STOP": 43
         }
       },
       "test_portfolio": {
-        "return_pct": 29.26,
-        "max_drawdown_pct": 11.4,
-        "taken": 50,
-        "skipped_max_positions": 39
+        "return_pct": 35.49,
+        "max_drawdown_pct": 8.69,
+        "taken": 45,
+        "skipped_max_positions": 42
       }
     },
     "20/10 no filter": {
       "train": {
-        "trades": 133,
-        "win_rate": 0.2556,
-        "avg_net_pct": 3.52,
-        "median_net_pct": -9.465,
-        "profit_factor": 1.432,
-        "total_pct": 468.11,
-        "avg_days": 16.3,
+        "trades": 128,
+        "win_rate": 0.2578,
+        "avg_net_pct": 3.511,
+        "median_net_pct": -9.456,
+        "profit_factor": 1.442,
+        "total_pct": 449.37,
+        "avg_days": 17.5,
         "best": 961.87,
         "worst": -22.69,
         "by_reason": {
-          "STOP": 70,
-          "TRAIL": 63
+          "STOP": 64,
+          "TRAIL": 64
         }
       },
       "test": {
-        "trades": 98,
-        "win_rate": 0.2959,
-        "avg_net_pct": 4.313,
-        "median_net_pct": -6.961,
-        "profit_factor": 1.638,
-        "total_pct": 422.7,
-        "avg_days": 17.9,
+        "trades": 94,
+        "win_rate": 0.2979,
+        "avg_net_pct": 4.396,
+        "median_net_pct": -7.254,
+        "profit_factor": 1.651,
+        "total_pct": 413.2,
+        "avg_days": 17.3,
         "best": 184.14,
         "worst": -20.96,
         "by_reason": {
-          "STOP": 50,
-          "TRAIL": 48
+          "TRAIL": 47,
+          "STOP": 47
         }
       },
       "test_portfolio": {
-        "return_pct": 21.0,
-        "max_drawdown_pct": 11.55,
-        "taken": 56,
-        "skipped_max_positions": 42
+        "return_pct": 29.42,
+        "max_drawdown_pct": 9.39,
+        "taken": 54,
+        "skipped_max_positions": 40
       }
     },
     "55/20 + BTC filter": {
       "train": {
-        "trades": 53,
-        "win_rate": 0.1698,
-        "avg_net_pct": -1.207,
-        "median_net_pct": -10.335,
-        "profit_factor": 0.872,
-        "total_pct": -63.95,
-        "avg_days": 21.8,
+        "trades": 49,
+        "win_rate": 0.2041,
+        "avg_net_pct": 0.676,
+        "median_net_pct": -10.221,
+        "profit_factor": 1.077,
+        "total_pct": 33.11,
+        "avg_days": 23.3,
         "best": 377.13,
         "worst": -22.69,
         "by_reason": {
-          "STOP": 35,
-          "TRAIL": 18
+          "STOP": 30,
+          "TRAIL": 19
         }
       },
       "test": {
         "trades": 61,
         "win_rate": 0.2295,
-        "avg_net_pct": -0.503,
-        "median_net_pct": -9.82,
-        "profit_factor": 0.942,
-        "total_pct": -30.66,
-        "avg_days": 20.8,
+        "avg_net_pct": 0.266,
+        "median_net_pct": -9.021,
+        "profit_factor": 1.033,
+        "total_pct": 16.24,
+        "avg_days": 20.7,
         "best": 145.73,
-        "worst": -26.9,
+        "worst": -19.36,
         "by_reason": {
-          "STOP": 43,
-          "TRAIL": 18
+          "STOP": 41,
+          "TRAIL": 20
         }
       },
       "test_portfolio": {
-        "return_pct": -6.26,
-        "max_drawdown_pct": 18.98,
-        "taken": 39,
-        "skipped_max_positions": 22
+        "return_pct": 1.59,
+        "max_drawdown_pct": 13.16,
+        "taken": 35,
+        "skipped_max_positions": 26
       }
     },
     "55/20 no filter": {
       "train": {
-        "trades": 56,
-        "win_rate": 0.1607,
-        "avg_net_pct": 1.994,
+        "trades": 52,
+        "win_rate": 0.1923,
+        "avg_net_pct": 3.853,
         "median_net_pct": -10.499,
-        "profit_factor": 1.194,
-        "total_pct": 111.68,
-        "avg_days": 21.8,
+        "profit_factor": 1.392,
+        "total_pct": 200.35,
+        "avg_days": 24.1,
         "best": 624.09,
         "worst": -33.87,
         "by_reason": {
-          "STOP": 38,
-          "TRAIL": 18
+          "STOP": 33,
+          "TRAIL": 19
         }
       },
       "test": {
         "trades": 65,
         "win_rate": 0.2154,
-        "avg_net_pct": -0.842,
-        "median_net_pct": -10.199,
-        "profit_factor": 0.904,
-        "total_pct": -54.74,
-        "avg_days": 19.9,
+        "avg_net_pct": -0.121,
+        "median_net_pct": -9.219,
+        "profit_factor": 0.985,
+        "total_pct": -7.84,
+        "avg_days": 19.8,
         "best": 145.73,
-        "worst": -26.9,
+        "worst": -19.36,
         "by_reason": {
-          "STOP": 47,
-          "TRAIL": 18
+          "STOP": 45,
+          "TRAIL": 20
         }
       },
       "test_portfolio": {
-        "return_pct": -2.6,
-        "max_drawdown_pct": 20.13,
-        "taken": 46,
-        "skipped_max_positions": 19
+        "return_pct": -3.73,
+        "max_drawdown_pct": 16.37,
+        "taken": 40,
+        "skipped_max_positions": 25
       }
     }
   },
   "verdict": {
     "chosen_on_train": "20/10 + BTC filter",
-    "test_trades": 89,
-    "test_avg_net_pct": 5.47,
-    "test_profit_factor": 1.852,
-    "test_portfolio_return_pct": 29.26,
-    "test_portfolio_max_dd_pct": 11.4,
-    "btc_buy_hold_test_pct": -30.9,
+    "test_trades": 87,
+    "test_avg_net_pct": 5.062,
+    "test_profit_factor": 1.759,
+    "test_portfolio_return_pct": 35.49,
+    "test_portfolio_max_dd_pct": 8.69,
+    "btc_buy_hold_test_pct": -31.69,
     "passes": true,
     "rule": "PASS = test >= 20 trades, avg > 0, PF > 1.2, portfolio return > 0"
   },
-  "btc_buy_hold_test_pct": -30.9,
+  "btc_buy_hold_test_pct": -31.69,
   "synthetic": false,
   "days": 730,
-  "run_at": "2026-12-13T16:01:15.684930+00:00"
+  "run_at": "2026-12-20T08:13:49.374962+00:00"
 }
